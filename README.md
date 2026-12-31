@@ -1,4 +1,4 @@
-# Split Buddy
+# Split Buddy (last updated: Dec 31 2026)
  
 An expense splitter for friends who travel together. It tracks who paid, who used what, and who owes whom.
  
